@@ -1,5 +1,5 @@
 {
-  "name": "Open WebUI · Muse Glimmer 30B Abliterated",
+  "name": "Muse Glimmer 30B Abliterated Open WebUI One Click",
   "imageName": "ghcr.io/acdevmedia/openwebui-muse-abliterated:glimmer",
   "containerDiskInGb": 30,
   "volumeInGb": 110,
