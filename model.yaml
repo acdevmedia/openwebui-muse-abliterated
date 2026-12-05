@@ -1,0 +1,47 @@
+schema_version: 1
+model:
+  id: mlasli/Muse-Glimmer-30B-Abliterated-BF16
+  revision: daf5fab76a0351a583714a92d88ebdb6eb48af35
+  served_name: muse-glimmer-30b-abliterated-bf16
+  format: safetensors
+  trust_remote_code: false
+  license: apache-2.0
+  allow_patterns:
+    - "model-*.safetensors"
+    - "LICENSE"
+    - "abliteration_info.json"
+    - "chat_template.jinja"
+    - "config.json"
+    - "generation_config.json"
+    - "model.safetensors.index.json"
+    - "tokenizer.json"
+    - "tokenizer_config.json"
+  expected_bytes: 59581790281
+  gguf_file: null
+  mmproj_file: null
+inference:
+  engine: vllm
+  dtype: bfloat16
+  quantization: null
+  tensor_parallel_size: 1
+  max_model_len: 8192
+  max_num_seqs: 2
+  gpu_memory_utilization: 0.90
+  kv_cache_dtype: auto
+  prefix_caching: true
+  chunked_prefill: true
+  kv_offload_gib: 0
+  attention_backend: null
+  tool_call_parser: muse_glimmer
+  enable_auto_tool_choice: true
+  reasoning_parser: muse_glimmer
+  generation_config: auto
+hardware:
+  recommended_vram_gib: 96
+  minimum_vram_gib: 80
+  minimum_disk_gib: 85
+  min_cuda_driver: "13.0"
+features:
+  vision: unverified
+  tool_calling: unverified
+  reasoning: unverified
