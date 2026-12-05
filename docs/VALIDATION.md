@@ -6,7 +6,7 @@ Runpod Secure Cloud, A100 80 GB PCIe, 5 December 2026. vLLM 0.34.0, Open WebUI 0
 
 Model listing, streamed chat, a native tool call (`muse_glimmer` parser; the code was not executed), GPU memory used by vLLM only, administrator sign-in, chat through Open WebUI, DOCX upload with a cited answer, and web search.
 
-This upload has no image-processor files, so it is served **text only** (`language_model_only: true`). These checks ran with that flag added by hand on the pod; the image built with it has not been run.
+This upload has no image-processor files, so it is served **text only** (`language_model_only: true`). The checks passed on the built image with that setting.
 In one streamed answer the reasoning repeated the question several times before answering.
 
 ## Not tested
