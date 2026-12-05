@@ -2,7 +2,7 @@
 
 ![Muse Glimmer 30B Abliterated](docs/banner.png)
 
-New to Runpod? Start with the [short guide](docs/runpod-readme.md).
+**[Deploy on Runpod](https://console.runpod.io/deploy?template=tifb7jd4a0)** · New to Runpod? Start with the [short guide](docs/runpod-readme.md).
 
 Open WebUI, vLLM, PostgreSQL + pgvector, Apache Tika, SearXNG and BGE-M3 document search, serving [mlasli/Muse-Glimmer-30B-Abliterated-BF16](https://huggingface.co/mlasli/Muse-Glimmer-30B-Abliterated-BF16) at a pinned revision.
 
